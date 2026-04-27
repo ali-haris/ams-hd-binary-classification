@@ -18,7 +18,8 @@ The implementation focuses on a compact and interpretable HDC pipeline suitable 
 The dataset used is:
 
 Dataset DOI: [10.6086/D1XM45](https://doi.org/10.6086/D1XM45)
-[Kaggle Version](https://doi.org/10.6086/D1XM45)
+
+Dataset Kaggle Version:[Link](https://www.kaggle.com/datasets/devharis/acute-mountain-sickness-ams)
 
 Main features used in this implementation:
 
